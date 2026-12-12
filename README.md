@@ -1,6 +1,6 @@
 # BridgeShot: Active Spatial Grounding and Counterfactual Bidirectional RL for Self-Correcting Multi-Shot Video Agents
 
-Official research codebase, **CulturalTrans-Bench** suite, experimental logs, and draft manuscript ([BridgeShot_Draft_Paper.pdf](paper/BridgeShot_Draft_Paper.pdf) | [LaTeX Source](paper/main.tex) | [Proposal](Research_Gap_And_Proposal.md)).
+Official research codebase, **CulturalTrans-Bench** suite, experimental logs, and draft manuscript ([Draft Paper v2 (PDF)](paper/BridgeShot_Draft_Paper_v2.pdf) | [LaTeX v2](paper/main_v2.tex) | [Draft v1](paper/BridgeShot_Draft_Paper.pdf) | [Proposal](Research_Gap_And_Proposal.md)).
 
 ## Overview
 
@@ -34,11 +34,20 @@ Official research codebase, **CulturalTrans-Bench** suite, experimental logs, an
 ├── tests/
 │   └── test_bridgeshot.py      # Unit tests (pytest)
 └── paper/
+    ├── BridgeShot_Draft_Paper_v2.pdf
+    ├── BridgeShot_Draft_Paper_v2.md
+    ├── main_v2.tex
     ├── BridgeShot_Draft_Paper.pdf
     ├── BridgeShot_Draft_Paper.md
     ├── main.tex
     ├── build_paper.py
     └── figures/
+        ├── fig0_architecture.png
+        ├── fig1_main_comparison.png
+        ├── fig2_rl_and_ablations.png
+        ├── fig3_live_vlm_planning.png
+        ├── fig4_live_vlm_vision.png
+        └── fig5_visual_world_qualitative.png
 ```
 
 ## Quick Start

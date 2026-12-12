@@ -13,6 +13,7 @@ Thumbs.db
 
 # Intermediate HTML used to render PDF
 paper/BridgeShot_Paper.html
+paper/BridgeShot_Paper_v2.html
 
 # Large upstream reference arXiv PDFs in working directory (~59 MB)
 260*.pdf
