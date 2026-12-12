@@ -1,0 +1,686 @@
+{
+  "benchmark": "CulturalTrans-Bench (25 held-out eval scripts / 20 RL train scripts, 5 seeds)",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "summary": {
+    "Naive-Sequential": {
+      "ARC": {
+        "mean": 0.7086,
+        "std": 0.0078
+      },
+      "WCI": {
+        "mean": 0.5704,
+        "std": 0.0139
+      },
+      "XCD": {
+        "mean": 0.1018,
+        "std": 0.008
+      },
+      "EAF": {
+        "mean": 0.616,
+        "std": 0.0053
+      },
+      "ESC": {
+        "mean": 0.5554,
+        "std": 0.0109
+      },
+      "TCS": {
+        "mean": 0.788,
+        "std": 0.0093
+      },
+      "CSC": {
+        "mean": 0.6217,
+        "std": 0.0067
+      },
+      "NF": {
+        "mean": 0.7834,
+        "std": 0.0
+      },
+      "Dyn": {
+        "mean": 0.7187,
+        "std": 0.0026
+      },
+      "InvalidToolPct": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "RecoveryRatePct": {
+        "mean": 16.0,
+        "std": 0.0
+      },
+      "MoveRatio": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "GenPerShot": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "ParityGap_ARC": {
+        "mean": 0.0618,
+        "std": 0.0236
+      },
+      "ParityGap_EAF": {
+        "mean": 0.0894,
+        "std": 0.0134
+      },
+      "ParityGap_ESC": {
+        "mean": 0.0671,
+        "std": 0.0151
+      }
+    },
+    "MV-Agent (Trunk-GDPO M=1)": {
+      "ARC": {
+        "mean": 0.837,
+        "std": 0.0054
+      },
+      "WCI": {
+        "mean": 0.7518,
+        "std": 0.0083
+      },
+      "XCD": {
+        "mean": 0.2509,
+        "std": 0.0196
+      },
+      "EAF": {
+        "mean": 0.6662,
+        "std": 0.0062
+      },
+      "ESC": {
+        "mean": 0.6411,
+        "std": 0.0111
+      },
+      "TCS": {
+        "mean": 0.9723,
+        "std": 0.0013
+      },
+      "CSC": {
+        "mean": 0.6978,
+        "std": 0.0111
+      },
+      "NF": {
+        "mean": 0.8634,
+        "std": 0.0
+      },
+      "Dyn": {
+        "mean": 0.7177,
+        "std": 0.0046
+      },
+      "InvalidToolPct": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "RecoveryRatePct": {
+        "mean": 16.0,
+        "std": 0.0
+      },
+      "MoveRatio": {
+        "mean": 0.2,
+        "std": 0.0
+      },
+      "GenPerShot": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "ParityGap_ARC": {
+        "mean": 0.0632,
+        "std": 0.0251
+      },
+      "ParityGap_EAF": {
+        "mean": 0.0876,
+        "std": 0.029
+      },
+      "ParityGap_ESC": {
+        "mean": 0.0718,
+        "std": 0.0148
+      }
+    },
+    "GroundShot-DAG (Training-Free)": {
+      "ARC": {
+        "mean": 0.8359,
+        "std": 0.0097
+      },
+      "WCI": {
+        "mean": 0.7746,
+        "std": 0.0131
+      },
+      "XCD": {
+        "mean": 0.266,
+        "std": 0.0148
+      },
+      "EAF": {
+        "mean": 0.7778,
+        "std": 0.006
+      },
+      "ESC": {
+        "mean": 0.5558,
+        "std": 0.0047
+      },
+      "TCS": {
+        "mean": 0.8774,
+        "std": 0.0055
+      },
+      "CSC": {
+        "mean": 0.7017,
+        "std": 0.0106
+      },
+      "NF": {
+        "mean": 0.8634,
+        "std": 0.0
+      },
+      "Dyn": {
+        "mean": 0.7216,
+        "std": 0.0016
+      },
+      "InvalidToolPct": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "RecoveryRatePct": {
+        "mean": 69.6,
+        "std": 8.2365
+      },
+      "MoveRatio": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "GenPerShot": {
+        "mean": 2.0,
+        "std": 0.0
+      },
+      "ParityGap_ARC": {
+        "mean": 0.0687,
+        "std": 0.0082
+      },
+      "ParityGap_EAF": {
+        "mean": 0.1311,
+        "std": 0.0161
+      },
+      "ParityGap_ESC": {
+        "mean": 0.0631,
+        "std": 0.0278
+      }
+    },
+    "Static-RL (No Tool Warmup / Geo-R1 Failure)": {
+      "ARC": {
+        "mean": 0.7687,
+        "std": 0.0114
+      },
+      "WCI": {
+        "mean": 0.675,
+        "std": 0.0183
+      },
+      "XCD": {
+        "mean": 0.217,
+        "std": 0.0173
+      },
+      "EAF": {
+        "mean": 0.6213,
+        "std": 0.0084
+      },
+      "ESC": {
+        "mean": 0.5823,
+        "std": 0.0072
+      },
+      "TCS": {
+        "mean": 0.7783,
+        "std": 0.0086
+      },
+      "CSC": {
+        "mean": 0.6799,
+        "std": 0.0064
+      },
+      "NF": {
+        "mean": 0.7158,
+        "std": 0.0076
+      },
+      "Dyn": {
+        "mean": 0.72,
+        "std": 0.0054
+      },
+      "InvalidToolPct": {
+        "mean": 71.7181,
+        "std": 5.6767
+      },
+      "RecoveryRatePct": {
+        "mean": 16.0,
+        "std": 0.0
+      },
+      "MoveRatio": {
+        "mean": 0.3878,
+        "std": 0.0641
+      },
+      "GenPerShot": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "ParityGap_ARC": {
+        "mean": 0.0925,
+        "std": 0.0134
+      },
+      "ParityGap_EAF": {
+        "mean": 0.1501,
+        "std": 0.0113
+      },
+      "ParityGap_ESC": {
+        "mean": 0.0619,
+        "std": 0.0251
+      }
+    },
+    "BridgeShot-Zero (Training-Free)": {
+      "ARC": {
+        "mean": 0.8989,
+        "std": 0.0079
+      },
+      "WCI": {
+        "mean": 0.8611,
+        "std": 0.0092
+      },
+      "XCD": {
+        "mean": 0.3331,
+        "std": 0.0056
+      },
+      "EAF": {
+        "mean": 0.8677,
+        "std": 0.0047
+      },
+      "ESC": {
+        "mean": 0.8487,
+        "std": 0.0073
+      },
+      "TCS": {
+        "mean": 0.9697,
+        "std": 0.0008
+      },
+      "CSC": {
+        "mean": 0.8198,
+        "std": 0.0066
+      },
+      "NF": {
+        "mean": 0.945,
+        "std": 0.0
+      },
+      "Dyn": {
+        "mean": 0.7188,
+        "std": 0.0053
+      },
+      "InvalidToolPct": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "RecoveryRatePct": {
+        "mean": 86.4,
+        "std": 8.2365
+      },
+      "MoveRatio": {
+        "mean": 0.5692,
+        "std": 0.0141
+      },
+      "GenPerShot": {
+        "mean": 2.0,
+        "std": 0.0
+      },
+      "ParityGap_ARC": {
+        "mean": -0.0075,
+        "std": 0.0069
+      },
+      "ParityGap_EAF": {
+        "mean": -0.0032,
+        "std": 0.0066
+      },
+      "ParityGap_ESC": {
+        "mean": 0.0429,
+        "std": 0.0119
+      }
+    },
+    "BridgeShot + BT-GDPO (Ours, Full)": {
+      "ARC": {
+        "mean": 0.9149,
+        "std": 0.0023
+      },
+      "WCI": {
+        "mean": 0.8786,
+        "std": 0.005
+      },
+      "XCD": {
+        "mean": 0.3367,
+        "std": 0.0116
+      },
+      "EAF": {
+        "mean": 0.8805,
+        "std": 0.0031
+      },
+      "ESC": {
+        "mean": 0.8584,
+        "std": 0.0064
+      },
+      "TCS": {
+        "mean": 0.9703,
+        "std": 0.0006
+      },
+      "CSC": {
+        "mean": 0.8323,
+        "std": 0.0042
+      },
+      "NF": {
+        "mean": 0.945,
+        "std": 0.0
+      },
+      "Dyn": {
+        "mean": 0.7183,
+        "std": 0.0036
+      },
+      "InvalidToolPct": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "RecoveryRatePct": {
+        "mean": 96.0,
+        "std": 2.5298
+      },
+      "MoveRatio": {
+        "mean": 0.5931,
+        "std": 0.0348
+      },
+      "GenPerShot": {
+        "mean": 1.9989,
+        "std": 0.0023
+      },
+      "ParityGap_ARC": {
+        "mean": -0.0067,
+        "std": 0.0094
+      },
+      "ParityGap_EAF": {
+        "mean": -0.0029,
+        "std": 0.0063
+      },
+      "ParityGap_ESC": {
+        "mean": 0.029,
+        "std": 0.0164
+      }
+    },
+    "Ablation: w/o Bidirectional Bridges": {
+      "ARC": {
+        "mean": 0.91,
+        "std": 0.0064
+      },
+      "WCI": {
+        "mean": 0.8754,
+        "std": 0.0058
+      },
+      "XCD": {
+        "mean": 0.335,
+        "std": 0.0153
+      },
+      "EAF": {
+        "mean": 0.8797,
+        "std": 0.0033
+      },
+      "ESC": {
+        "mean": 0.8576,
+        "std": 0.0035
+      },
+      "TCS": {
+        "mean": 0.8958,
+        "std": 0.0039
+      },
+      "CSC": {
+        "mean": 0.8312,
+        "std": 0.0041
+      },
+      "NF": {
+        "mean": 0.945,
+        "std": 0.0
+      },
+      "Dyn": {
+        "mean": 0.7205,
+        "std": 0.0034
+      },
+      "InvalidToolPct": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "RecoveryRatePct": {
+        "mean": 92.8,
+        "std": 8.9084
+      },
+      "MoveRatio": {
+        "mean": 0.5749,
+        "std": 0.0533
+      },
+      "GenPerShot": {
+        "mean": 1.984,
+        "std": 0.0293
+      },
+      "ParityGap_ARC": {
+        "mean": -0.0058,
+        "std": 0.0098
+      },
+      "ParityGap_EAF": {
+        "mean": -0.0064,
+        "std": 0.006
+      },
+      "ParityGap_ESC": {
+        "mean": 0.0349,
+        "std": 0.0182
+      }
+    },
+    "Ablation: w/ 2D Inpaint (No Active Nav)": {
+      "ARC": {
+        "mean": 0.9053,
+        "std": 0.0029
+      },
+      "WCI": {
+        "mean": 0.8702,
+        "std": 0.0041
+      },
+      "XCD": {
+        "mean": 0.3289,
+        "std": 0.0158
+      },
+      "EAF": {
+        "mean": 0.8736,
+        "std": 0.0022
+      },
+      "ESC": {
+        "mean": 0.6382,
+        "std": 0.009
+      },
+      "TCS": {
+        "mean": 0.9702,
+        "std": 0.0006
+      },
+      "CSC": {
+        "mean": 0.7531,
+        "std": 0.0084
+      },
+      "NF": {
+        "mean": 0.905,
+        "std": 0.0
+      },
+      "Dyn": {
+        "mean": 0.7221,
+        "std": 0.0052
+      },
+      "InvalidToolPct": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "RecoveryRatePct": {
+        "mean": 95.2,
+        "std": 4.6648
+      },
+      "MoveRatio": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "GenPerShot": {
+        "mean": 2.0,
+        "std": 0.0
+      },
+      "ParityGap_ARC": {
+        "mean": 0.0,
+        "std": 0.0047
+      },
+      "ParityGap_EAF": {
+        "mean": -0.0001,
+        "std": 0.0078
+      },
+      "ParityGap_ESC": {
+        "mean": 0.0059,
+        "std": 0.0087
+      }
+    },
+    "Ablation: w/ Irreversible Canonical Lock": {
+      "ARC": {
+        "mean": 0.849,
+        "std": 0.0064
+      },
+      "WCI": {
+        "mean": 0.7998,
+        "std": 0.0108
+      },
+      "XCD": {
+        "mean": 0.2906,
+        "std": 0.0043
+      },
+      "EAF": {
+        "mean": 0.8653,
+        "std": 0.0044
+      },
+      "ESC": {
+        "mean": 0.8572,
+        "std": 0.0035
+      },
+      "TCS": {
+        "mean": 0.9713,
+        "std": 0.0017
+      },
+      "CSC": {
+        "mean": 0.8133,
+        "std": 0.0082
+      },
+      "NF": {
+        "mean": 0.945,
+        "std": 0.0
+      },
+      "Dyn": {
+        "mean": 0.7208,
+        "std": 0.0061
+      },
+      "InvalidToolPct": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "RecoveryRatePct": {
+        "mean": 16.0,
+        "std": 0.0
+      },
+      "MoveRatio": {
+        "mean": 0.5558,
+        "std": 0.0285
+      },
+      "GenPerShot": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "ParityGap_ARC": {
+        "mean": -0.0112,
+        "std": 0.004
+      },
+      "ParityGap_EAF": {
+        "mean": 0.0022,
+        "std": 0.0089
+      },
+      "ParityGap_ESC": {
+        "mean": 0.0371,
+        "std": 0.0056
+      }
+    },
+    "Ablation: Holistic Reward Only (No Entity RL)": {
+      "ARC": {
+        "mean": 0.8683,
+        "std": 0.009
+      },
+      "WCI": {
+        "mean": 0.8178,
+        "std": 0.0136
+      },
+      "XCD": {
+        "mean": 0.3034,
+        "std": 0.0132
+      },
+      "EAF": {
+        "mean": 0.8014,
+        "std": 0.0032
+      },
+      "ESC": {
+        "mean": 0.814,
+        "std": 0.0033
+      },
+      "TCS": {
+        "mean": 0.9694,
+        "std": 0.0016
+      },
+      "CSC": {
+        "mean": 0.7946,
+        "std": 0.0078
+      },
+      "NF": {
+        "mean": 0.9034,
+        "std": 0.0
+      },
+      "Dyn": {
+        "mean": 0.7162,
+        "std": 0.0049
+      },
+      "InvalidToolPct": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "RecoveryRatePct": {
+        "mean": 96.0,
+        "std": 3.5777
+      },
+      "MoveRatio": {
+        "mean": 0.5761,
+        "std": 0.0104
+      },
+      "GenPerShot": {
+        "mean": 1.9989,
+        "std": 0.0023
+      },
+      "ParityGap_ARC": {
+        "mean": 0.0672,
+        "std": 0.0077
+      },
+      "ParityGap_EAF": {
+        "mean": 0.121,
+        "std": 0.0118
+      },
+      "ParityGap_ESC": {
+        "mean": 0.0911,
+        "std": 0.019
+      }
+    }
+  },
+  "learning_curves": {
+    "MV-Agent (Trunk-GDPO M=1)": [
+      0.6395,
+      0.641,
+      0.6402,
+      0.6402
+    ],
+    "BridgeShot + BT-GDPO (Ours, Full)": [
+      0.774,
+      0.7777,
+      0.7739,
+      0.7738
+    ]
+  }
+}

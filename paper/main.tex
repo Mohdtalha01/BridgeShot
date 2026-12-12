@@ -1,0 +1,56 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[margin=0.65in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,hyperref}
+\title{\textbf{BridgeShot: Active Spatial Grounding and Counterfactual Bidirectional RL for Self-Correcting Multi-Shot Video Agents}}
+\author{M.Tech Research Manuscript -- PhD Application Portfolio}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Agentic Vision-Language Model (VLM) frameworks extend video synthesis and spatial reasoning beyond static single-pass inference, yet three contemporaneous paradigms---GroundShot, MV Agent, and GeoAgent---expose five coupled limitations: a scheduling--continuity dilemma, passive/artifact-prone spatial grounding, confirmation-bias lock-in, static-RL tool collapse, and cultural/metric misalignment. We introduce \textbf{BridgeShot}, combining (i) canonical-first DAG scheduling with two-sided transition bridges, (ii) embodied active POMDP spatial exploration, (iii) contradiction-aware provisional canonical belief memory, and (iv) Beam-Trunk GDPO (\texttt{BT-GDPO}) with tool-validity SFT warmup and decoupled entity-continuity rewards. Evaluated across 45 scripts (315 shots) in \textbf{CulturalTrans-Bench} and rendered multimodal street grids, 5-seed PyTorch RL runs achieve ARC=0.915, ESC=0.858, TCS=0.970, 96.0\% prior recovery, and 0.0\% invalid tool calls, corroborated by live \texttt{gemini-3.5-flash-lite} orchestration and multimodal vision navigation experiments.
+\end{abstract}
+\section{Introduction}
+Long-horizon multi-shot video synthesis requires preserving entity identity, 3D scene layout, and causal cross-cut state transitions around frozen video backbones. Non-causal anchor scheduling (GroundShot~\cite{groundshot}) prevents early weak-anchor drift via DAG reordering but breaks cut continuity and relies on 2D background inpainting. Sequential multi-agent RL (MV Agent~\cite{mvagent}) maintains transition frames via Trunk-GDPO but locks into narrative-order greedy rollouts, passive camera traversal, and holistic ViCLIP metrics. Meanwhile, GeoAgent~\cite{geoagent} reveals anchor-induced confirmation bias, static-RL tool-calling collapse (\texttt{Geo-R1 7B}: 87.1\% invalid actions), and 50--103\% developed-vs.-developing error disparities. BridgeShot resolves these five gaps in a unified framework.
+\section{Method}
+\textbf{Bidirectional DAG--Bridge Scheduling.} Shots execute in anchor-first topological order $\pi$, typing each shot as \texttt{ANCHOR}, \texttt{CAUSAL\_FORWARD}, or \texttt{BIDIRECTIONAL\_BRIDGE} conditioned on two-sided boundaries $[\hat{I}_t^{\text{open}}, \hat{I}_t^{\text{close}}]$.\\
+\textbf{Active Spatial Explorer.} Up to $B_{\text{nav}}=5$ camera moves maximize view utility $U(v,\kappa_t) = 0.45q(v) + 0.30(1-\text{occ}(v)) + 0.25\,\text{align}(\theta_v,\kappa_t) + 0.35\mathbf{1}_{\text{core}} - \lambda_{\text{spin}}\mathbf{1}_{\text{spin}}$.\\
+\textbf{Provisional Belief Memory \& BT-GDPO.} Contradictions ($\text{sim}<0.55$) trigger falsification probes and gated canonical upgrades. \texttt{BT-GDPO} performs tool-validity SFT warmup followed by decoupled five-reward normalization across $K=4$ candidates with DAPO clipping $(\varepsilon_\ell=0.2,\varepsilon_h=0.3)$ and $M=2$ counterfactual beam backtracking.
+\section{Experiments}
+\textit{Scope Disclosure:} Experiments ran on a 12-core CPU workstation (8\,GB RAM, no CUDA GPU). Experiment~1 evaluates PyTorch \texttt{BT-GDPO} in a calibrated POMDP environment (rather than 14B video diffusion); Experiments~2 and~3 execute live \texttt{gemini-3.5-flash-lite} API inference.
+\begin{table*}[t]
+\centering\small
+\caption{Experiment 1 (5 seeds, 25 held-out CulturalTrans-Bench scripts) and component ablations.}
+\begin{tabular}{lccccccc}
+\toprule
+Method & ARC $\uparrow$ & ESC $\uparrow$ & TCS $\uparrow$ & Trap Rec (\%) $\uparrow$ & Inv. Tool (\%) $\downarrow$ & Parity Gap $\Delta$ $\downarrow$ \\
+\midrule
+Naive-Sequential & 0.709 & 0.555 & 0.788 & 16.0 & 0.0 & +0.062 \\
+Static-RL (No Warmup) & 0.769 & 0.582 & 0.778 & 16.0 & 71.7 & +0.092 \\
+GroundShot-DAG & 0.836 & 0.556 & 0.877 & 69.6 & 0.0 & +0.069 \\
+MV-Agent (Trunk M=1) & 0.837 & 0.641 & 0.972 & 16.0 & 0.0 & +0.063 \\
+BridgeShot-Zero & 0.899 & 0.849 & 0.970 & 86.4 & 0.0 & -0.007 \\
+\textbf{BridgeShot + BT-GDPO (Full)} & \textbf{0.915} & \textbf{0.858} & \textbf{0.970} & \textbf{96.0} & \textbf{0.0} & \textbf{-0.007} \\
+\midrule
+w/o Bidirectional Bridges & 0.910 & 0.858 & 0.896 & 92.8 & 0.0 & -0.006 \\
+w/ 2D Inpaint (No Active Nav) & 0.905 & 0.638 & 0.970 & 95.2 & 0.0 & +0.000 \\
+w/ Irreversible Lock & 0.849 & 0.857 & 0.971 & 16.0 & 0.0 & -0.011 \\
+Holistic Reward Only & 0.868 & 0.814 & 0.969 & 96.0 & 0.0 & +0.067 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/fig1_main_comparison.png}
+\caption{5-seed consistency comparison on CulturalTrans-Bench.}
+\end{figure*}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/fig2_rl_and_ablations.png}
+\caption{PyTorch BT-GDPO learning curves and component ablations.}
+\end{figure*}
+\begin{thebibliography}{9}
+\bibitem{groundshot} Y. Lai et al. \textit{GroundShot: Visually Consistent Multi-Shot Long Video Generation via Entity-Grounded Shot Scheduling}. arXiv:2606.20799v1, 2026.
+\bibitem{geoagent} A. Mukherjee et al. \textit{GeoAgent: Evaluating VLM Geolocalization Through Embodied Navigation}. arXiv:2608.29483v1, 2026.
+\bibitem{mvagent} X. Kong et al. \textit{MV Agent: Multi-Agent Video Generation via Consistent Condition Construction and Shot-Level Policy Optimization}. arXiv:2609.30609v1, 2026.
+\end{thebibliography}
+\end{document}

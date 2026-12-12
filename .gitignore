@@ -1,0 +1,18 @@
+# Python & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+
+# Intermediate HTML used to render PDF
+paper/BridgeShot_Paper.html
+
+# Large upstream reference arXiv PDFs in working directory (~59 MB)
+260*.pdf

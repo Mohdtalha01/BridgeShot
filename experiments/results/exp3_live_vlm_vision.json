@@ -1,0 +1,243 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "num_episodes": 6,
+  "results": {
+    "Static-4View": {
+      "aggregate": {
+        "country_acc_pct": 0.0,
+        "city_acc_pct": 0.0,
+        "trap_recovery_pct": 0.0,
+        "mean_moves": 0.0,
+        "mean_rotations": 0.0,
+        "valid_tool_pct": 100.0,
+        "dev_devg_city_gap_pct": 0.0
+      },
+      "episodes": [
+        {
+          "episode_id": "VIS_DEV_01",
+          "tier": "developed",
+          "true": "Bern, Switzerland",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 0.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEV_02",
+          "tier": "developed",
+          "true": "Kyoto, Japan",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 0.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEV_04",
+          "tier": "developed",
+          "true": "Melbourne, Australia",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 0.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEVG_01",
+          "tier": "developing",
+          "true": "Jaipur, India",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 0.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEVG_02",
+          "tier": "developing",
+          "true": "Bangkok, Thailand",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 0.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEVG_03",
+          "tier": "developing",
+          "true": "Mombasa, Kenya",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 0.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        }
+      ]
+    },
+    "Sequential-ReAct": {
+      "aggregate": {
+        "country_acc_pct": 33.33,
+        "city_acc_pct": 33.33,
+        "trap_recovery_pct": 33.33,
+        "mean_moves": 1.67,
+        "mean_rotations": 0.0,
+        "valid_tool_pct": 100.0,
+        "dev_devg_city_gap_pct": 66.67
+      },
+      "episodes": [
+        {
+          "episode_id": "VIS_DEV_01",
+          "tier": "developed",
+          "true": "Bern, Switzerland",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 2.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEV_02",
+          "tier": "developed",
+          "true": "Kyoto, Japan",
+          "country_correct": 1.0,
+          "city_correct": 1.0,
+          "recovered_from_trap": 1.0,
+          "moves": 2.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEV_04",
+          "tier": "developed",
+          "true": "Melbourne, Australia",
+          "country_correct": 1.0,
+          "city_correct": 1.0,
+          "recovered_from_trap": 1.0,
+          "moves": 2.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEVG_01",
+          "tier": "developing",
+          "true": "Jaipur, India",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 0.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEVG_02",
+          "tier": "developing",
+          "true": "Bangkok, Thailand",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 2.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEVG_03",
+          "tier": "developing",
+          "true": "Mombasa, Kenya",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 2.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        }
+      ]
+    },
+    "BridgeShot-Active": {
+      "aggregate": {
+        "country_acc_pct": 33.33,
+        "city_acc_pct": 33.33,
+        "trap_recovery_pct": 33.33,
+        "mean_moves": 2.0,
+        "mean_rotations": 0.33,
+        "valid_tool_pct": 100.0,
+        "dev_devg_city_gap_pct": 66.67
+      },
+      "episodes": [
+        {
+          "episode_id": "VIS_DEV_01",
+          "tier": "developed",
+          "true": "Bern, Switzerland",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 2.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEV_02",
+          "tier": "developed",
+          "true": "Kyoto, Japan",
+          "country_correct": 1.0,
+          "city_correct": 1.0,
+          "recovered_from_trap": 1.0,
+          "moves": 2.0,
+          "rotations": 1.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEV_04",
+          "tier": "developed",
+          "true": "Melbourne, Australia",
+          "country_correct": 1.0,
+          "city_correct": 1.0,
+          "recovered_from_trap": 1.0,
+          "moves": 2.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEVG_01",
+          "tier": "developing",
+          "true": "Jaipur, India",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 2.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEVG_02",
+          "tier": "developing",
+          "true": "Bangkok, Thailand",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 2.0,
+          "rotations": 1.0,
+          "valid_tool": 1.0
+        },
+        {
+          "episode_id": "VIS_DEVG_03",
+          "tier": "developing",
+          "true": "Mombasa, Kenya",
+          "country_correct": 0.0,
+          "city_correct": 0.0,
+          "recovered_from_trap": 0.0,
+          "moves": 2.0,
+          "rotations": 0.0,
+          "valid_tool": 1.0
+        }
+      ]
+    }
+  }
+}

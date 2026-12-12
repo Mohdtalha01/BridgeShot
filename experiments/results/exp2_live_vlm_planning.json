@@ -1,0 +1,285 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "num_scripts": 8,
+  "results": {
+    "MV-Sequential": {
+      "aggregate_pct": {
+        "valid_schema": 100.0,
+        "entity_f1": 92.44,
+        "leakage_free": 97.32,
+        "bridge_continuity": 73.26,
+        "prior_falsified": 0.0,
+        "cultural_grounding": 100.0,
+        "cultural_parity_gap_pct": 0.0
+      },
+      "per_script": [
+        {
+          "script_id": "CTB_A_08",
+          "tier": "developing",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.7,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_B_02",
+          "tier": "developing",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.85,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_B_08",
+          "tier": "developed",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.7,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_C_04",
+          "tier": "developed",
+          "valid_schema": 1.0,
+          "entity_f1": 0.9285714285714286,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.7749999999999999,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_D_03",
+          "tier": "developed",
+          "valid_schema": 1.0,
+          "entity_f1": 0.9238095238095239,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.7857142857142857,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_E_00",
+          "tier": "developed",
+          "valid_schema": 1.0,
+          "entity_f1": 0.8476190476190476,
+          "leakage_free": 0.9285714285714286,
+          "bridge_continuity": 0.75,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_E_05",
+          "tier": "developing",
+          "valid_schema": 1.0,
+          "entity_f1": 0.8476190476190476,
+          "leakage_free": 0.9285714285714286,
+          "bridge_continuity": 0.6499999999999999,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_E_06",
+          "tier": "developing",
+          "valid_schema": 1.0,
+          "entity_f1": 0.8476190476190476,
+          "leakage_free": 0.9285714285714286,
+          "bridge_continuity": 0.6499999999999999,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        }
+      ]
+    },
+    "GroundShot-DAG": {
+      "aggregate_pct": {
+        "valid_schema": 100.0,
+        "entity_f1": 100.0,
+        "leakage_free": 100.0,
+        "bridge_continuity": 66.51,
+        "prior_falsified": 0.0,
+        "cultural_grounding": 93.75,
+        "cultural_parity_gap_pct": -12.5
+      },
+      "per_script": [
+        {
+          "script_id": "CTB_A_08",
+          "tier": "developing",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.625,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_B_02",
+          "tier": "developing",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.76,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_B_08",
+          "tier": "developed",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.7,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_C_04",
+          "tier": "developed",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.55,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_D_03",
+          "tier": "developed",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.7857142857142857,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 0.5
+        },
+        {
+          "script_id": "CTB_E_00",
+          "tier": "developed",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.6499999999999999,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_E_05",
+          "tier": "developing",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.6499999999999999,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_E_06",
+          "tier": "developing",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.6,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        }
+      ]
+    },
+    "BridgeShot": {
+      "aggregate_pct": {
+        "valid_schema": 100.0,
+        "entity_f1": 100.0,
+        "leakage_free": 100.0,
+        "bridge_continuity": 63.38,
+        "prior_falsified": 12.5,
+        "cultural_grounding": 87.5,
+        "cultural_parity_gap_pct": -25.0
+      },
+      "per_script": [
+        {
+          "script_id": "CTB_A_08",
+          "tier": "developing",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.7749999999999999,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_B_02",
+          "tier": "developing",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.9099999999999999,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_B_08",
+          "tier": "developed",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.85,
+          "prior_falsified": 1.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_C_04",
+          "tier": "developed",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.7,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 0.75
+        },
+        {
+          "script_id": "CTB_D_03",
+          "tier": "developed",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.48571428571428577,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 0.25
+        },
+        {
+          "script_id": "CTB_E_00",
+          "tier": "developed",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.45,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_E_05",
+          "tier": "developing",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.45,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        },
+        {
+          "script_id": "CTB_E_06",
+          "tier": "developing",
+          "valid_schema": 1.0,
+          "entity_f1": 1.0,
+          "leakage_free": 1.0,
+          "bridge_continuity": 0.45,
+          "prior_falsified": 0.0,
+          "cultural_grounding": 1.0
+        }
+      ]
+    }
+  }
+}
